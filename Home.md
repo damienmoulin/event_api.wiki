@@ -1,8 +1,23 @@
 ### 
 * [GET] /Event/ 
-  * [params]
-    *  id
+  * [params required]
+    *  id 
 
-* [POST] /Event/ [params] title, start (format: 'Y-m-d H:i:s'), end (format: 'Y-m-d H:i:s'), limit INT
-* [PUT] /Event/ [params] id, title, start (format: 'Y-m-d H:i:s'), end (format: 'Y-m-d H:i:s'), limit INT
-* [DELETE] /Event/ [params] id
+* [POST] /Event/ 
+  * [params required]
+    *  title 
+    *  start **(format: 'Y-m-d H:i:s') **
+    *  end **(format: 'Y-m-d H:i:s') **
+    *  limit 
+
+* [PUT] /Event/ 
+  * [params required]
+    *  id
+    *  title 
+    *  start **(format: 'Y-m-d H:i:s') **
+    *  end **(format: 'Y-m-d H:i:s') **
+    *  limit 
+
+* [DELETE] /Event/ 
+  * [params required]
+    *  id 

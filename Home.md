@@ -21,3 +21,11 @@
 * [DELETE] /Event/ 
   * [params required]
     *  id 
+
+* [POST] /Entry/ 
+  * [params required]
+    *  firstname
+    *  lastname 
+    *  email
+    *  event_id
+    *  phone 
